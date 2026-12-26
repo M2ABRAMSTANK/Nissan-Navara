@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2015–2021 Australian D23 NP300 profile.
+command_id: 7E0.7E8.228861|f=2015;2016;2017;2018;2019;2020;2021
+test_cases:
+- expected_values:
+    NAVARA_SG_DILUTION: 0.0
+  response: '7E8056288610000'
+- expected_values:
+    NAVARA_SG_DILUTION: 5.0
+  response: '7E8056288610CB2'
